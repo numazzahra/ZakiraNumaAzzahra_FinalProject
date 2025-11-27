@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kotoba - Your Words, Your Japan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">
+                    <h1>🎌 Kotoba</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#explorer">Explorer</a></li>
+                    <li><a href="#grammar">Grammar</a></li>
+                    <li><a href="#culture">Culture</a></li>
+                    <li><a href="#kanji">Kanji</a></li>
+                    <li><a href="#games">Games</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+                <div class="nav-controls">
+                    <button id="theme-toggle" class="theme-toggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="menu-toggle" id="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Your Words, <span class="highlight">Your Japan</span></h1>
+                <p class="hero-subtitle">Experience Japanese through immersive virtual journeys, not memorization</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" id="start-journey">Start Journey</button>
+                    <button class="btn btn-secondary">Explore Features</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Japanese Street">
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <main class="main-content">
+        <!-- Japan Explorer -->
+        <section id="explorer" class="feature-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>🗾 Japan Explorer</h2>
+                    <p>Explore Japan virtually while learning the language</p>
+                </div>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="https://www.theinvisibletourist.com/wp-content/uploads/2021/09/featured_205-.jpg" alt="Tokyo Street">
+                        </div>
+                        <div class="feature-content">
+                            <h3>Virtual Tours</h3>
+                            <p>Explore Tokyo, Kyoto, and Osaka with interactive language guides.</p>
+                            <a href="virtual-tour.html" class="btn btn-outline">Start Tour</a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Japanese Conversation">
+                        </div>
+                        <div class="feature-content">
+                            <h3>Conversation Practice</h3>
+                            <p>Interact with local NPCs to practice conversation skills.</p>
+                            <a href="conversation.html" class="btn btn-outline">Try Now</a>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="https://images.unsplash.com/photo-1563492065599-3520f775eeed?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Japanese Restaurant">
+                        </div>
+                        <div class="feature-content">
+                            <h3>Real-life Scenarios</h3>
+                            <p>Learn language in real situations like shopping or ordering food.</p>
+                            <a href="scenarios.html" class="btn btn-outline">View Scenarios</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bunpo Garden -->
+        <section id="grammar" class="feature-section alt-bg">
+            <div class="container">
+                <div class="section-header">
+                    <h2>📚 Bunpo Garden</h2>
+                    <p>Learn grammar with growing garden visualization</p>
+                </div>
+                <div class="grammar-visualization">
+                    <div class="garden-container">
+                        <div class="grammar-plant" data-level="basic">
+                            <div class="plant-image">
+                                <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Basic Grammar">
+                            </div>
+                            <div class="plant-growth"></div>
+                            <span>Basic Patterns</span>
+                        </div>
+                        <div class="grammar-plant" data-level="intermediate">
+                            <div class="plant-image">
+                                <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Intermediate Grammar">
+                            </div>
+                            <div class="plant-growth"></div>
+                            <span>Intermediate Patterns</span>
+                        </div>
+                        <div class="grammar-plant" data-level="advanced">
+                            <div class="plant-image">
+                                <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Advanced Grammar">
+                            </div>
+                            <div class="plant-growth"></div>
+                            <span>Advanced Patterns</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="progress-section">
+                    <h3>Your Learning Progress</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="grammar-progress"></div>
+                    </div>
+                    <p>45% of 100 grammar patterns mastered</p>
+                    <a href="grammar.html" class="btn btn-primary" style="margin-top: 1rem;">Continue Learning</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Culture Dojo -->
+        <section id="culture" class="feature-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>🎎 Culture Dojo</h2>
+                    <p>Learn language through Japanese cultural practices</p>
+                </div>
+                <div class="culture-cards">
+                    <div class="culture-card">
+                        <div class="culture-image">
+                            <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Tea Ceremony">
+                        </div>
+                        <h3>Tea Ceremony</h3>
+                        <p>Learn vocabulary and phrases used in traditional tea ceremonies.</p>
+                        <a href="tea-ceremony.html" class="btn btn-outline" style="margin: 1rem;">Learn More</a>
+                    </div>
+                    <div class="culture-card">
+                        <div class="culture-image">
+                            <img src="https://cdn.gaijinpot.com/wp-content/uploads/sites/4/2018/05/Hakata-Gion-Yamakasa-1-1024x683.jpg" alt="Matsuri Festival">
+                        </div>
+                        <h3>Matsuri Festival</h3>
+                        <p>Simulate festival experiences with dialogues and interactions.</p>
+                        <a href="festival.html" class="btn btn-outline" style="margin: 1rem;">Join Festival</a>
+                    </div>
+                    <div class="culture-card">
+                        <div class="culture-image">
+                            <img src="https://www.upgrade.co.jp/wp-content/uploads/2024/09/japanese-business-culture.jpg" alt="Business Etiquette">
+                        </div>
+                        <h3>Business Etiquette</h3>
+                        <p>Learn formal language and etiquette for professional environments.</p>
+                        <a href="business.html" class="btn btn-outline" style="margin: 1rem;">Start Training</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kanji Canvas -->
+        <section id="kanji" class="feature-section alt-bg">
+            <div class="container">
+                <div class="section-header">
+                    <h2>🎯 Kanji Canvas</h2>
+                    <p>Learn to write kanji with AI feedback</p>
+                </div>
+                <div class="kanji-section">
+                    <div class="kanji-display">
+                        <div class="kanji-character" id="current-kanji">日</div>
+                        <p class="kanji-meaning">Meaning: Sun, Day</p>
+                        <p class="kanji-reading">Reading: にち (nichi), ひ (hi)</p>
+                        <a href="kanji-practice.html" class="btn btn-primary" style="margin-top: 1rem;">Practice More</a>
+                    </div>
+                    <div class="kanji-practice">
+                        <div class="practice-canvas-container">
+                            <canvas id="kanji-canvas" width="300" height="300"></canvas>
+                            <div class="canvas-controls">
+                                <button id="clear-canvas" class="btn btn-small">Clear</button>
+                                <button id="check-kanji" class="btn btn-small btn-primary">Check</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="kanji-progress">
+                    <h3>Kanji You've Learned</h3>
+                    <div class="kanji-grid">
+                        <div class="learned-kanji">日</div>
+                        <div class="learned-kanji">本</div>
+                        <div class="learned-kanji">語</div>
+                        <div class="learned-kanji">人</div>
+                        <div class="learned-kanji">水</div>
+                        <div class="learned-kanji">火</div>
+                    </div>
+                    <a href="kanji-library.html" class="btn btn-outline" style="margin-top: 1rem;">View All Kanji</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Game Center -->
+        <section id="games" class="feature-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>🎮 Game Center</h2>
+                    <p>Improve your Japanese with fun games</p>
+                </div>
+                <div class="games-grid">
+                    <div class="game-card">
+                        <div class="game-image">
+                            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Kana Speed Game">
+                        </div>
+                        <div class="game-content">
+                            <h3>Kana Speed</h3>
+                            <p>Type hiragana and katakana as fast as possible before they fall.</p>
+                            <a href="kana-speed.html" class="btn btn-game">Play Now</a>
+                        </div>
+                    </div>
+                    <div class="game-card">
+                        <div class="game-image">
+                            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Anki Battle Game">
+                        </div>
+                        <div class="game-content">
+                            <h3>Anki Battle</h3>
+                            <p>Collect vocabulary in an exciting RPG adventure.</p>
+                            <a href="anki-battle.html" class="btn btn-game">Start Adventure</a>
+                        </div>
+                    </div>
+                    <div class="game-card">
+                        <div class="game-image">
+                            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Listening Ninja Game">
+                        </div>
+                        <div class="game-content">
+                            <h3>Listening Ninja</h3>
+                            <p>Sharpen listening skills with ninja challenges.</p>
+                            <a href="listening-ninja.html" class="btn btn-game">Take Mission</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🎌 Kotoba</h3>
+                    <p>Your Words, Your Japan</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Features</h4>
+                    <ul>
+                        <li><a href="#explorer">Japan Explorer</a></li>
+                        <li><a href="#grammar">Bunpo Garden</a></li>
+                        <li><a href="#culture">Culture Dojo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Learn</h4>
+                    <ul>
+                        <li><a href="#kanji">Kanji Canvas</a></li>
+                        <li><a href="#games">Game Center</a></li>
+                        <li><a href="#">JLPT Preparation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="profile.html">About Us</a></li>
+                        <li><a href="#">Help</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Zakira Numa Azzahra. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

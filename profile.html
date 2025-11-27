@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - Kotoba</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">
+                    <h1>🎌 Kotoba</h1></a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html#explorer">Explorer</a></li>
+                    <li><a href="index.html#grammar">Grammar</a></li>
+                    <li><a href="index.html#culture">Culture</a></li>
+                    <li><a href="index.html#kanji">Kanji</a></li>
+                    <li><a href="index.html#games">Games</a></li>
+                    <li><a href="profile.html" class="active">Profile</a></li>
+                </ul>
+                <div class="nav-controls">
+                    <button id="theme-toggle" class="theme-toggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="menu-toggle" id="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Profile Section -->
+    <main class="profile-main">
+        <div class="container">
+            <div class="profile-header">
+                <div class="profile-avatar">
+                    <div class="avatar-container">
+                        <img src="https://i.pinimg.com/736x/59/c0/14/59c0140ecb417f08a48dd80784ba6b84.jpg" alt="Profile Avatar" id="profile-image">
+                        <button class="edit-avatar" id="edit-avatar">
+                            <i class="fas fa-camera"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="profile-info">
+                    <h1 id="profile-name">Nagumo</h1>
+                    <p id="profile-level">Level: 初心者 (Beginner)</p>
+                    <div class="profile-stats">
+                        <div class="stat">
+                            <span class="stat-number" id="streak-days">5</span>
+                            <span class="stat-label">Day Streak</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" id="learned-words">127</span>
+                            <span class="stat-label">Words Learned</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" id="completed-lessons">24</span>
+                            <span class="stat-label">Lessons Completed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-content">
+                <div class="profile-section">
+                    <h2>Learning Progress</h2>
+                    <div class="progress-cards">
+                        <div class="progress-card">
+                            <div class="progress-image">
+                                <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Vocabulary">
+                            </div>
+                            <h3>Vocabulary</h3>
+                            <div class="progress-circle" data-progress="65">
+                                <span>65%</span>
+                            </div>
+                            <p>127 of 200 words</p>
+                        </div>
+                        <div class="progress-card">
+                            <div class="progress-image">
+                                <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Grammar">
+                            </div>
+                            <h3>Grammar</h3>
+                            <div class="progress-circle" data-progress="45">
+                                <span>45%</span>
+                            </div>
+                            <p>45 of 100 patterns</p>
+                        </div>
+                        <div class="progress-card">
+                            <div class="progress-image">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrPLtJaEklstZABV-gr6TLgWxU0qPbDS48jw&s" alt="Kanji">
+                            </div>
+                            <h3>Kanji</h3>
+                            <div class="progress-circle" data-progress="30">
+                                <span>30%</span>
+                            </div>
+                            <p>60 of 200 kanji</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-section">
+                    <h2>Recent Achievements</h2>
+                    <div class="achievements">
+                        <div class="achievement">
+                            <div class="achievement-image">
+                                <img src="https://images.unsplash.com/photo-1579546929662-711aa81148cf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="5 Day Streak">
+                            </div>
+                            <div class="achievement-info">
+                                <h3>5 Day Streak</h3>
+                                <p>Studied for 5 consecutive days</p>
+                                <span class="achievement-date">Today</span>
+                            </div>
+                        </div>
+                        <div class="achievement">
+                            <div class="achievement-image">
+                                <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="100 Words">
+                            </div>
+                            <div class="achievement-info">
+                                <h3>First 100 Words</h3>
+                                <p>Learned 100 Japanese words</p>
+                                <span class="achievement-date">2 days ago</span>
+                            </div>
+                        </div>
+                        <div class="achievement">
+                            <div class="achievement-image">
+                                <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Kanji Master">
+                            </div>
+                            <div class="achievement-info">
+                                <h3>Kanji Artist</h3>
+                                <p>Completed 50 kanji exercises</p>
+                                <span class="achievement-date">1 week ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-section">
+                    <h2>Profile Settings</h2>
+                    <div class="settings">
+                        <div class="setting-group">
+                            <label for="username">Username</label>
+                            <input type="text" id="username" value="Nagumo">
+                        </div>
+                        <div class="setting-group">
+                            <label for="learning-goal">Learning Goal</label>
+                            <select id="learning-goal">
+                                <option value="travel">For Travel</option>
+                                <option value="anime">For Anime/Manga</option>
+                                <option value="work">For Work</option>
+                                <option value="academic">For Academic</option>
+                            </select>
+                        </div>
+                        <div class="setting-group">
+                            <label for="daily-goal">Daily Goal (minutes)</label>
+                            <input type="range" id="daily-goal" min="5" max="60" value="15">
+                            <span id="goal-value">15 minutes</span>
+                        </div>
+                        <button class="btn btn-primary" id="save-settings">Save Changes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🎌 Kotoba</h3>
+                    <p>Your Words, Your Japan</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Features</h4>
+                    <ul>
+                        <li><a href="index.html#explorer">Japan Explorer</a></li>
+                        <li><a href="index.html#grammar">Bunpo Garden</a></li>
+                        <li><a href="index.html#culture">Culture Dojo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Learn</h4>
+                    <ul>
+                        <li><a href="index.html#kanji">Kanji Canvas</a></li>
+                        <li><a href="index.html#games">Game Center</a></li>
+                        <li><a href="#">JLPT Preparation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="profile.html">About Us</a></li>
+                        <li><a href="#">Help</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Zakira Numa Azzahra. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

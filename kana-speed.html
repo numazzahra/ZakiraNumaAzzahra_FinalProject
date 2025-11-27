@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kana Speed - Kotoba</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">
+                    <h1>🎌 Kotoba</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html#explorer">Explorer</a></li>
+                    <li><a href="index.html#grammar">Grammar</a></li>
+                    <li><a href="index.html#culture">Culture</a></li>
+                    <li><a href="index.html#kanji">Kanji</a></li>
+                    <li><a href="index.html#games">Games</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+                <div class="nav-controls">
+                    <button id="theme-toggle" class="theme-toggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="menu-toggle" id="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Kana Speed Game -->
+    <main class="game-main">
+        <div class="container">
+            <div class="game-header">
+                <h1>⚡ Kana Speed</h1>
+                <p>Type hiragana and katakana before they disappear!</p>
+            </div>
+
+            <div class="game-controls">
+                <div class="game-stats">
+                    <div class="stat">
+                        <span class="stat-label">Score</span>
+                        <span class="stat-value" id="score">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Lives</span>
+                        <span class="stat-value" id="lives">3</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Time</span>
+                        <span class="stat-value" id="timer">60</span>
+                    </div>
+                </div>
+
+                <div class="game-settings">
+                    <select id="kana-type">
+                        <option value="hiragana">Hiragana Only</option>
+                        <option value="katakana">Katakana Only</option>
+                        <option value="both">Both Hiragana & Katakana</option>
+                    </select>
+                    <select id="difficulty">
+                        <option value="easy">Easy</option>
+                        <option value="medium">Medium</option>
+                        <option value="hard">Hard</option>
+                    </select>
+                    <button class="btn btn-primary" id="start-game">Start Game</button>
+                    <button class="btn btn-secondary" id="pause-game" style="display: none;">Pause</button>
+                </div>
+            </div>
+
+            <div class="game-area">
+                <div class="falling-kana-container" id="falling-kana-container">
+                    <!-- Falling kana characters will appear here -->
+                </div>
+
+                <div class="input-area">
+                    <input type="text" id="kana-input" placeholder="Type the romaji here..." disabled>
+                    <button class="btn btn-secondary" id="hint-btn">Hint</button>
+                    <button class="btn btn-outline" id="skip-btn">Skip</button>
+                </div>
+
+                <div class="current-target">
+                    <h3>Current Target:</h3>
+                    <div class="target-display" id="target-display">
+                        Type the romaji for the falling characters
+                    </div>
+                </div>
+
+                <div class="kana-reference">
+                    <h3>Kana Reference</h3>
+                    <div class="reference-table">
+                        <div class="reference-column">
+                            <h4>Hiragana</h4>
+                            <div class="kana-grid" id="hiragana-reference">
+                                <!-- Hiragana reference will be generated here -->
+                            </div>
+                        </div>
+                        <div class="reference-column">
+                            <h4>Katakana</h4>
+                            <div class="kana-grid" id="katakana-reference">
+                                <!-- Katakana reference will be generated here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-instructions">
+                <h3>How to Play</h3>
+                <ol>
+                    <li>Click "Start Game" to begin</li>
+                    <li>Type the romaji (English reading) of the falling kana characters</li>
+                    <li>Press Enter to submit your answer</li>
+                    <li>Earn 10 points for each correct answer</li>
+                    <li>Lose 1 life when kana reach the bottom</li>
+                    <li>Use hints sparingly (costs 5 points)</li>
+                    <li>Game ends when time runs out or you lose all lives</li>
+                </ol>
+            </div>
+        </div>
+    </main>
+
+    <!-- Game Over Modal -->
+    <div class="modal" id="game-over-modal">
+        <div class="modal-content">
+            <h2>Game Over!</h2>
+            <div class="final-stats">
+                <div class="final-stat">
+                    <span class="stat-label">Final Score</span>
+                    <span class="stat-value" id="final-score">0</span>
+                </div>
+                <div class="final-stat">
+                    <span class="stat-label">Correct Answers</span>
+                    <span class="stat-value" id="correct-answers">0</span>
+                </div>
+                <div class="final-stat">
+                    <span class="stat-label">Accuracy</span>
+                    <span class="stat-value" id="accuracy">0%</span>
+                </div>
+            </div>
+            <div class="performance-rating" id="performance-rating">
+                <!-- Performance rating will appear here -->
+            </div>
+            <div class="modal-buttons">
+                <button class="btn btn-primary" id="play-again">Play Again</button>
+                <button class="btn btn-secondary" id="back-to-menu">Back to Menu</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🎌 Kotoba</h3>
+                    <p>Your Words, Your Japan</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Features</h4>
+                    <ul>
+                        <li><a href="index.html#explorer">Japan Explorer</a></li>
+                        <li><a href="index.html#grammar">Bunpo Garden</a></li>
+                        <li><a href="index.html#culture">Culture Dojo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Learn</h4>
+                    <ul>
+                        <li><a href="index.html#kanji">Kanji Canvas</a></li>
+                        <li><a href="index.html#games">Game Center</a></li>
+                        <li><a href="#">JLPT Preparation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="profile.html">About Us</a></li>
+                        <li><a href="#">Help</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Zakira Numa Azzahra. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="kana-speed.js"></script>
+</body>
+</html>
